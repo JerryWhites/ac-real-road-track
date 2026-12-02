@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "ac-real-road-track",
+  "description": "Build an Assetto Corsa track from a real road, in Python, with Claude Code.",
+  "owner": {
+    "name": "JerryWhites",
+    "url": "https://github.com/JerryWhites"
+  },
+  "plugins": [
+    {
+      "name": "ac-real-road-track",
+      "description": "Real road to Assetto Corsa point-to-point track: route, elevation, aerial photos, road and terrain mesh, houses, trees, fences, kn5 writer. No Blender.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

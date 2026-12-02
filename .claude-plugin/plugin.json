@@ -1,0 +1,9 @@
+{
+  "name": "ac-real-road-track",
+  "version": "1.0.0",
+  "description": "Real road to Assetto Corsa point-to-point track: route, elevation, aerial photos, road and terrain mesh, houses, trees, fences, kn5 writer. No Blender.",
+  "author": {
+    "name": "JerryWhites",
+    "url": "https://github.com/JerryWhites"
+  }
+}
